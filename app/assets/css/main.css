@@ -1,0 +1,141 @@
+
+body{
+padding: 0;
+margin: 0;
+max-width: 100%;
+font-family: 'Montserrat', sans-serif;
+
+}
+.header_conatiner{
+        max-width: 90%;
+    margin: 0 auto;
+    border-radius: 50px;
+    /* box-shadow: 0 4px 2px -2px gray; */
+        box-shadow: -4px 3px 6px rgb(0 0 0 / 16%);
+    z-index: 99999;
+    position: relative;
+    border: none;
+}
+.header{
+ min-height: 50px;
+}
+.search_bar{
+    margin-right:unset ;
+}
+.header_conatiner .logo{
+    width: 70px;
+    margin-left: 30px;
+}
+.search_bar{
+    position: relative;
+}
+.search_bar img{
+position: absolute;
+     left: 5px;
+    top: 7px;
+}
+.search_bar input{
+    width: 100%;
+    border-radius: 50px;
+    border-color: #919189;
+    border: none;
+    outline: none;
+    min-height: 40px;
+    background: #F7F7F8;
+    padding-left: 34px;
+}
+
+
+/* Container styling */
+.header-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  border-radius: 50px;
+  padding: 6px 12px;
+  gap: 10px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Deliver to section */
+.deliver-to {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+}
+
+.country-btn {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  background-color: white;
+    border: 1px solid #000000;
+      border-radius: 41px;
+    padding: 0px 13px;
+  cursor: pointer;
+  font-weight: 500;
+  flex-direction: column;
+}
+
+.country-btn img {
+ width: 36px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+/* Icons */
+.icon-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.icon-group img{
+  width: 25px;
+}
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 18px;
+  color: #333;
+}
+
+.icon-btn:hover {
+  color: #000;
+}
+
+/* Divider line */
+.divider {
+  width: 1px;
+  height: 20px;
+  background-color: #ccc;
+}
+
+/* Notification badge on bag */
+.bag-icon {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  border-radius: 50%;
+}
+
+/* Optional: smooth hover */
+.icon-btn i {
+  transition: transform 0.2s ease;
+}
+.icon-btn:hover i {
+  transform: scale(1.1);
+}
+
+
